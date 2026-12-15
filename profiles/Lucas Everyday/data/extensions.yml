@@ -1,21 +1,30 @@
 disabled:
-  - id: GitHub.copilot-chat
-    uuid: 7ec7d6e6-b89e-4cc5-a59b-d6c4d238246f
-enabled:
   - id: 3xpo.regionfolding
     uuid: f92a6546-c4cf-4ed8-83ed-b27cf86f74f3
   - id: alexcvzz.vscode-sqlite
     uuid: eaee103c-e866-4b73-87f8-3749cab64da2
   - id: antfu.icons-carbon
     uuid: 659a35e1-7b7f-4b47-822d-0d96fd6e13e7
+  - id: christian-kohler.npm-intellisense
+    uuid: dff6b801-247e-40e9-82e8-8c9b1d19d1b8
+  - id: christian-kohler.path-intellisense
+    uuid: a41c1549-4053-44d4-bf30-60fc809b4a86
   - id: DavidBookstaber.outline-regions-plus
     uuid: 11529c35-ca4c-434f-8256-2e7324331d67
   - id: dnamsons.kimbie-dark-plus
     uuid: 67d88220-ea2a-4566-984d-43d4136f0467
   - id: dustypomerleau.rust-syntax
     uuid: 235e8b64-5222-49db-978c-cb45e727cd14
+  - id: ecmel.vscode-html-css
+    uuid: aaee577c-f062-495a-9816-0cbd442f1d25
+  - id: esbenp.prettier-vscode
+    uuid: 96fa4707-6983-4489-b7c5-d5ffdfdcce90
+  - id: formulahendry.auto-rename-tag
+    uuid: 6e440e71-8ed9-4f25-bb78-4b13096b8a03
   - id: formulahendry.code-runner
     uuid: a6a0c5b2-d078-4bf5-a9ee-4e37054414b3
+  - id: GitHub.copilot-chat
+    uuid: 7ec7d6e6-b89e-4cc5-a59b-d6c4d238246f
   - id: jeanp413.open-remote-ssh
     uuid: 9fc16cea-08e2-4ae5-bf75-224004d722ff
   - id: jinchanghyeok.explorer-sort
@@ -50,5 +59,6 @@ enabled:
     uuid: 4a33d425-aeca-4b11-aa38-4daa3dd3da26
   - id: vadimcn.vscode-lldb
     uuid: bee31e34-a44b-4a76-9ec2-e9fd1439a0f6
+enabled:
   - id: zokugun.cron-tasks
     uuid: b7bbbbd5-7a39-4312-87aa-ef6a41de67fb
