@@ -90,5 +90,6 @@
   "workbench.editor.showTabs": "single",
   "explorer.confirmDelete": false,
   "rust-analyzer.inlayHints.typeHints.location": "end_of_line",
-  "rust-analyzer.lens.location": "above_whole_item"
+  "rust-analyzer.lens.location": "above_whole_item",
+  "workbench.colorTheme": "Kimbie Dark+"
 }
