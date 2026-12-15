@@ -1,0 +1,94 @@
+{
+  "nifty.auto-hide.enabled": false,
+  "autoHidePlus.autoHidePanel": true,
+  "editor.minimap.renderCharacters": false,
+  "editor.minimap.showSlider": "always",
+  "workbench.panel.showLabels": false,
+  "workbench.browser.showInTitleBar": false,
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.productIconTheme": "icons-carbon",
+  "workbench.colorCustomizations": {
+    // Editor>
+    "editor.background": "#0d0603",
+    "editor.lineHighlightBackground": "#5e452b99",
+    "editorCursor.foreground": "#ffc905",
+    // Selection and search
+    "editor.selectionBackground": "#ba7c005f",
+    "editor.selectionHighlightBackground": "#fbff0026",
+    "editor.findMatchBackground": "#d99b19",
+    "editor.findMatchHighlightBackground": "#ea9b0055",
+    // Editor tabs
+    "editorGroupHeader.tabsBackground": "#191209",
+    "tab.activeBackground": "#684c0b",
+    "tab.inactiveBackground": "#191209",
+    "tab.activeForeground": "#fff0c2",
+    "tab.inactiveForeground": "#8a704e",
+    "tab.activeBorderTop": "#e2b30c",
+    "tab.unfocusedActiveBackground": "#51412c",
+    // Activity bar
+    "activityBar.background": "#221a0f",
+    "activityBar.foreground": "#d3af86",
+    "activityBar.activeBorder": "#e2b30c",
+    "activityBar.activeBackground": "#684c0b",
+    "activityBar.inactiveForeground": "#a57a4c",
+    // Sidebar
+    "sideBar.background": "#362712",
+    "sideBar.foreground": "#d3af86",
+    // Panel and terminal
+    "panel.background": "#191209",
+    "panelTitle.activeBorder": "#e2b30c",
+    // Panel views
+    "terminal.background": "#0d0603",
+    "outputView.background": "#0d0603",
+    "debugConsole.background": "#0d0603",
+    // Sticky Scroll
+    "editorStickyScroll.background": "#0d0603",
+    "editorStickyScroll.border": "#5e452b",
+    // Empty editor group header
+    "editorGroupHeader.noTabsBackground": "#191209",
+  },
+  "coloredRegions.namedColors": {
+    "imports": "#7d00133f",
+    "constants": "#7d00133f",
+    "main": "#e11d4812",
+    "functions": "#e11d4812",
+    "tests": "#e11d4812",
+  },
+  "chat.titleBar.openInAgentsWindow.enabled": false,
+  "chat.disableAIFeatures": false,
+  "json.schemaDownload.trustedDomains": {
+    "https://developer.microsoft.com/json-schemas/": true,
+    "https://json-schema.org/": true,
+    "https://json.schemastore.org/": true,
+    "https://raw.githubusercontent.com/devcontainers/spec/": true,
+    "https://raw.githubusercontent.com/microsoft/vscode/": true,
+    "https://schema.tauri.app": true,
+    "https://schemastore.azurewebsites.net/": true,
+    "https://spec.openapis.org/": true,
+    "https://www.schemastore.org/": true
+  },
+  "outlinePlus.regionsView.shouldAutoHighlightActiveRegion": true,
+  "3xpo.regionfolder": {
+    "[rust]": {
+      "defaultFoldStartRegex": "\\s*//region\\s*\\[closed\\]\\s*(.*)",
+      "foldStart": "//region",
+      "foldStartRegex": "\\s*//region\\s*(.*)",
+      "foldEnd": "//endregion",
+      "foldEndRegex": "\\s*//endregion"
+    }
+  },
+  "outlinePlus.regionBoundaryPatternByLanguageId": {
+    "rust": {
+      "startRegex": "^\\s*\\/\\/region\\s*(?:\\[[^\\]]*\\]\\s*)*(.*?)\\s*$",
+      "endRegex": "^\\s*\\/\\/endregion(?:\\s.*)?$"
+    }
+  },
+  "git.autofetch": true,
+  "security.workspace.trust.untrustedFiles": "open",
+  "explorer.fileNesting.enabled": true,
+  "editor.formatOnSave": true,
+  "workbench.editor.showTabs": "single",
+  "explorer.confirmDelete": false,
+  "rust-analyzer.inlayHints.typeHints.location": "end_of_line",
+  "rust-analyzer.lens.location": "above_whole_item"
+}
